@@ -1,0 +1,5 @@
+/__pycache__
+/runs*
+locals.py
+/tiny-imagenet-200
+/cifar*
